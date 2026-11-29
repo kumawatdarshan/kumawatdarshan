@@ -27,11 +27,11 @@ Let’s chat about Linux magic, RPG min-maxxing or just the current DHH scene.
 
 #### ⭐ Recent Stars
 
-- [encryptarun/qwen-api](https://github.com/encryptarun/qwen-api) (2 weeks ago) - Qwen Web API proxy with OpenAI-compatible endpoints for Qwen chat, image, video, and research models.
+- [tfthushaar/CyberBane](https://github.com/tfthushaar/CyberBane) (4 days ago) - 
+- [encryptarun/qwen-api](https://github.com/encryptarun/qwen-api) (3 weeks ago) - Qwen Web API proxy with OpenAI-compatible endpoints for Qwen chat, image, video, and research models.
 - [Flow-Tube/Flow](https://github.com/Flow-Tube/Flow) (1 month ago) - A modern, feature-rich YouTube and YouTube  Music client with local recommendation for Android built with Jetpack Compose
 - [ioncodes/sly](https://github.com/ioncodes/sly) (1 month ago) - A modern multi-system emulator and debugger written in Rust. Supports Windows, Linux, macOS, browsers and mobile phones!
 - [testcontainers/testcontainers-rs-modules-community](https://github.com/testcontainers/testcontainers-rs-modules-community) (1 month ago) - Community maintained modules for Testcontainers for Rust
-- [ValveSoftware/gamescope](https://github.com/ValveSoftware/gamescope) (1 month ago) - SteamOS session compositing window manager
 
 <div>
     <a href="#"><img alt="Darshan's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=kumawatdarshan&custom_title=Darshan%27s%20Contribution%20Graph&bg_color=0D1117&color=FFFFFF&line=2c83f8&point=FFFFFF&hide_border=true" /></a>
