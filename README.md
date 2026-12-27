@@ -11,7 +11,7 @@ Let’s chat about Linux magic, RPG min-maxxing or just the current DHH scene.
 #### 👷 What am I working on:
 
 
-- [kumawatdarshan/merchmix-assignment](https://github.com/kumawatdarshan/merchmix-assignment) -  (2 days ago)
+- [kumawatdarshan/merchmix-assignment](https://github.com/kumawatdarshan/merchmix-assignment) -  (1 week ago)
 - [kumawatdarshan/nix-dots](https://github.com/kumawatdarshan/nix-dots) - My System Configuration managed by nix. (3 months ago)
 - [kumawatdarshan/bevy_lint-flake](https://github.com/kumawatdarshan/bevy_lint-flake) - Simple flake for bevy lint (4 months ago)
 - [kumawatdarshan/tree-sitter-mcp](https://github.com/kumawatdarshan/tree-sitter-mcp) - Tree Sitter MCP server. (4 months ago)
@@ -27,11 +27,11 @@ Let’s chat about Linux magic, RPG min-maxxing or just the current DHH scene.
 
 #### ⭐ Recent Stars
 
-- [Niko1221/Strata](https://github.com/Niko1221/Strata) (1 day ago) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
-- [irori-app/irori](https://github.com/irori-app/irori) (1 day ago) - Every game you own, around one fire. A fast, native game launcher for Linux, macOS and Windows: Epic Games, GOG, Amazon, itch.io, Steam, emulators and your own games in one library.
-- [LootJunkieAzza/NVForever](https://github.com/LootJunkieAzza/NVForever) (2 days ago) - NVForever Rebuilt New Vegas Game Engine in Rust
-- [villevu/UnhobbleX](https://github.com/villevu/UnhobbleX) (3 days ago) - Multithreaded CPU PhysX for classic PhysX games: Metro, Borderlands 2, Mafia II, Batman: Arkham and more.
-- [manic-systems/tack](https://github.com/manic-systems/tack) (4 days ago) - a full-featured nix pinning system
+- [hgaiser/moonshine](https://github.com/hgaiser/moonshine) (3 days ago) - Headless streaming server for Moonlight clients, written in Rust.
+- [aklivity/zilla](https://github.com/aklivity/zilla) (3 days ago) - 🦎 A lightweight, streaming-native, multi-protocol gateway for AI, APIs, and real-time data. Route LLM requests across providers, govern MCP tools, and connect Kafka, MQTT, and HTTP through one high-performance engine with shared security and observability.
+- [pshycodr/bakbak](https://github.com/pshycodr/bakbak) (4 days ago) -  Offline push-to-talk voice dictation for Linux
+- [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) (5 days ago) - LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
+- [dial9-rs/dial9](https://github.com/dial9-rs/dial9) (5 days ago) - Always-on profiler for Rust designed for production
 
 <div>
     <a href="#"><img alt="Darshan's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=kumawatdarshan&custom_title=Darshan%27s%20Contribution%20Graph&bg_color=0D1117&color=FFFFFF&line=2c83f8&point=FFFFFF&hide_border=true" /></a>
